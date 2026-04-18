@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Andiwali</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="font-family:sans-serif;padding:20px">
+  <h2>Andiwali Expense Tracker</h2>
+  <input id="desc" placeholder="Expense"><br><br>
+  <input id="amount" type="number" placeholder="Amount"><br><br>
+  <button onclick="add()">Add</button>
+
+  <h3>Total: <span id="total">0</span></h3>
+
+  <script>
+    let total = 0;
+    function add(){
+      let amt = Number(document.getElementById('amount').value);
+      total += amt;
+      document.getElementById('total').innerText = total;
+    }
+  </script>
+</body>
+</html>
